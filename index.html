@@ -1,0 +1,486 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Sunny Bytes — Premium Eco Fresh Fruits delivered from nature to your door. 100% organic, handpicked, and full of sunshine." />
+  <title>Sunny Bytes | Eco Fresh Fruits</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800;900&family=Playfair+Display:ital,wght@0,700;1,600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- ===== NAVBAR ===== -->
+  <nav class="navbar" id="navbar">
+    <div class="nav-container">
+      <a href="#" class="logo" id="logo-link">
+        <span class="logo-icon">🌿</span>
+        <span class="logo-text">Sunny<span class="logo-accent">Bytes</span></span>
+      </a>
+      <ul class="nav-links" id="nav-links">
+        <li><a href="#about" class="nav-link">About</a></li>
+        <li><a href="#fruits" class="nav-link">Fruits</a></li>
+        <li><a href="#why-us" class="nav-link">Why Us</a></li>
+        <li><a href="#testimonials" class="nav-link">Reviews</a></li>
+        <li><a href="#contact" class="nav-link">Contact</a></li>
+      </ul>
+      <a href="#order" class="btn btn-nav" id="nav-order-btn">Order Now</a>
+      <button class="hamburger" id="hamburger-btn" aria-label="Toggle menu">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </nav>
+
+  <!-- ===== HERO ===== -->
+  <section class="hero" id="hero">
+    <div class="hero-bg-circles">
+      <div class="circle c1"></div>
+      <div class="circle c2"></div>
+      <div class="circle c3"></div>
+    </div>
+    <div class="hero-content">
+      <div class="hero-badge">🌱 100% Organic &amp; Eco Certified</div>
+      <h1 class="hero-title">
+        Nature's Purest<br>
+        <span class="hero-title-gradient">Sunny Bites</span>
+      </h1>
+      <p class="hero-subtitle">
+        Hand-picked eco fresh fruits — bursting with flavor, packed with nutrients, and delivered straight from the farm to your table.
+      </p>
+      <div class="hero-cta-group">
+        <a href="#order" class="btn btn-primary" id="hero-order-btn">
+          <span>Shop Fresh</span>
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+        </a>
+        <a href="#about" class="btn btn-ghost" id="hero-learn-btn">Learn More</a>
+      </div>
+      <div class="hero-stats">
+        <div class="stat">
+          <span class="stat-number">500+</span>
+          <span class="stat-label">Happy Customers</span>
+        </div>
+        <div class="stat-divider"></div>
+        <div class="stat">
+          <span class="stat-number">30+</span>
+          <span class="stat-label">Fruit Varieties</span>
+        </div>
+        <div class="stat-divider"></div>
+        <div class="stat">
+          <span class="stat-number">100%</span>
+          <span class="stat-label">Eco Certified</span>
+        </div>
+      </div>
+    </div>
+    <div class="hero-image-wrap">
+      <div class="hero-image-glow"></div>
+      <img src="hero.png" alt="Assortment of fresh eco fruits" class="hero-img" id="hero-img" />
+      <div class="floating-badge fb1">🍊 Fresh Today</div>
+      <div class="floating-badge fb2">🌿 Eco Grown</div>
+      <div class="floating-badge fb3">⭐ 4.9 Rating</div>
+    </div>
+    <div class="hero-wave">
+      <svg viewBox="0 0 1440 80" preserveAspectRatio="none"><path d="M0,40 C360,80 1080,0 1440,40 L1440,80 L0,80 Z" fill="#fff"/></svg>
+    </div>
+  </section>
+
+  <!-- ===== ABOUT ===== -->
+  <section class="about section" id="about">
+    <div class="container">
+      <div class="section-tag">Our Story</div>
+      <h2 class="section-title">From Sunny Farms<br><span class="highlight">To Your Table</span></h2>
+      <div class="about-grid">
+        <div class="about-text">
+          <p>At <strong>Sunny Bytes</strong>, we believe that food is medicine. We partner directly with certified eco farms to bring you the freshest, most nutrient-dense fruits — harvested at peak ripeness and delivered with zero compromise on quality.</p>
+          <p>Every single fruit in our collection is grown without harmful pesticides, respecting both your health and our planet. Our supply chain is transparent, traceable, and committed to sustainability.</p>
+          <ul class="about-features">
+            <li>
+              <span class="feat-icon">🌾</span>
+              <div>
+                <strong>Farm-Direct Sourcing</strong>
+                <span>We work directly with eco-certified farmers</span>
+              </div>
+            </li>
+            <li>
+              <span class="feat-icon">🚚</span>
+              <div>
+                <strong>Same-Day Delivery</strong>
+                <span>From farm to your door in under 24 hours</span>
+              </div>
+            </li>
+            <li>
+              <span class="feat-icon">♻️</span>
+              <div>
+                <strong>Zero Waste Packaging</strong>
+                <span>100% biodegradable and recyclable packaging</span>
+              </div>
+            </li>
+          </ul>
+        </div>
+        <div class="about-visual">
+          <div class="about-card ac1">
+            <span class="ac-icon">🌍</span>
+            <strong>Eco Impact</strong>
+            <p>We plant 1 tree for every 10 orders placed</p>
+          </div>
+          <div class="about-card ac2">
+            <span class="ac-icon">🧪</span>
+            <strong>Lab Tested</strong>
+            <p>Every batch tested for pesticides & quality</p>
+          </div>
+          <div class="about-card ac3">
+            <span class="ac-icon">💚</span>
+            <strong>Non-GMO</strong>
+            <p>Natural seeds, natural growth, natural taste</p>
+          </div>
+          <div class="about-card ac4">
+            <span class="ac-icon">⚡</span>
+            <strong>Peak Nutrition</strong>
+            <p>Harvested at optimal ripeness for max nutrients</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== FRUITS SHOWCASE ===== -->
+  <section class="fruits section" id="fruits">
+    <div class="fruits-bg"></div>
+    <div class="container">
+      <div class="section-tag">Our Selection</div>
+      <h2 class="section-title">Handpicked <span class="highlight">Eco Fruits</span></h2>
+      <p class="section-subtitle">Each fruit is carefully selected for taste, nutrition, and eco compatibility</p>
+
+      <div class="fruits-filter" id="fruits-filter">
+        <button class="filter-btn active" data-filter="all" id="filter-all">All</button>
+        <button class="filter-btn" data-filter="tropical" id="filter-tropical">🌴 Tropical</button>
+        <button class="filter-btn" data-filter="berry" id="filter-berry">🍓 Berries</button>
+        <button class="filter-btn" data-filter="citrus" id="filter-citrus">🍋 Citrus</button>
+        <button class="filter-btn" data-filter="classic" id="filter-classic">🍎 Classic</button>
+      </div>
+
+      <div class="fruits-grid" id="fruits-grid">
+
+        <div class="fruit-card" data-category="citrus" id="fruit-orange">
+          <div class="fruit-card-img-wrap">
+            <span class="fruit-emoji">🍊</span>
+            <div class="fruit-badge">Bestseller</div>
+          </div>
+          <div class="fruit-card-body">
+            <h3>Valencia Orange</h3>
+            <p>Juicy, sun-kissed and bursting with Vitamin C. Perfect for fresh juice or snacking.</p>
+            <div class="fruit-card-footer">
+              <span class="fruit-price">$4.99 <small>/ kg</small></span>
+              <button class="btn btn-sm" id="add-orange">Add to Cart</button>
+            </div>
+          </div>
+        </div>
+
+        <div class="fruit-card" data-category="tropical" id="fruit-mango">
+          <div class="fruit-card-img-wrap">
+            <span class="fruit-emoji">🥭</span>
+            <div class="fruit-badge badge-new">New</div>
+          </div>
+          <div class="fruit-card-body">
+            <h3>Alphonso Mango</h3>
+            <p>The king of mangoes — creamy, aromatic, and impossibly sweet. Direct from eco farms.</p>
+            <div class="fruit-card-footer">
+              <span class="fruit-price">$7.99 <small>/ kg</small></span>
+              <button class="btn btn-sm" id="add-mango">Add to Cart</button>
+            </div>
+          </div>
+        </div>
+
+        <div class="fruit-card" data-category="berry" id="fruit-strawberry">
+          <div class="fruit-card-img-wrap">
+            <span class="fruit-emoji">🍓</span>
+          </div>
+          <div class="fruit-card-body">
+            <h3>Garden Strawberry</h3>
+            <p>Sweet, fragrant, and rich in antioxidants. Handpicked at peak ripeness every morning.</p>
+            <div class="fruit-card-footer">
+              <span class="fruit-price">$5.49 <small>/ 500g</small></span>
+              <button class="btn btn-sm" id="add-strawberry">Add to Cart</button>
+            </div>
+          </div>
+        </div>
+
+        <div class="fruit-card" data-category="tropical" id="fruit-kiwi">
+          <div class="fruit-card-img-wrap">
+            <span class="fruit-emoji">🥝</span>
+          </div>
+          <div class="fruit-card-body">
+            <h3>Golden Kiwi</h3>
+            <p>Tropical sweetness meets vibrant green nutrition. More Vitamin C than an orange!</p>
+            <div class="fruit-card-footer">
+              <span class="fruit-price">$6.29 <small>/ kg</small></span>
+              <button class="btn btn-sm" id="add-kiwi">Add to Cart</button>
+            </div>
+          </div>
+        </div>
+
+        <div class="fruit-card" data-category="classic" id="fruit-apple">
+          <div class="fruit-card-img-wrap">
+            <span class="fruit-emoji">🍎</span>
+            <div class="fruit-badge badge-eco">Eco Pick</div>
+          </div>
+          <div class="fruit-card-body">
+            <h3>Gala Apple</h3>
+            <p>Crisp, naturally sweet, and grown without a single chemical. A classic reinvented.</p>
+            <div class="fruit-card-footer">
+              <span class="fruit-price">$3.99 <small>/ kg</small></span>
+              <button class="btn btn-sm" id="add-apple">Add to Cart</button>
+            </div>
+          </div>
+        </div>
+
+        <div class="fruit-card" data-category="citrus" id="fruit-lemon">
+          <div class="fruit-card-img-wrap">
+            <span class="fruit-emoji">🍋</span>
+          </div>
+          <div class="fruit-card-body">
+            <h3>Sicilian Lemon</h3>
+            <p>Intensely aromatic and zesty. The secret ingredient of chefs and wellness enthusiasts.</p>
+            <div class="fruit-card-footer">
+              <span class="fruit-price">$3.49 <small>/ kg</small></span>
+              <button class="btn btn-sm" id="add-lemon">Add to Cart</button>
+            </div>
+          </div>
+        </div>
+
+        <div class="fruit-card" data-category="berry" id="fruit-blueberry">
+          <div class="fruit-card-img-wrap">
+            <span class="fruit-emoji">🍇</span>
+          </div>
+          <div class="fruit-card-body">
+            <h3>Wild Blueberry</h3>
+            <p>Tiny but mighty — packed with antioxidants and brain-boosting phytonutrients.</p>
+            <div class="fruit-card-footer">
+              <span class="fruit-price">$8.99 <small>/ 500g</small></span>
+              <button class="btn btn-sm" id="add-blueberry">Add to Cart</button>
+            </div>
+          </div>
+        </div>
+
+        <div class="fruit-card" data-category="tropical" id="fruit-pineapple">
+          <div class="fruit-card-img-wrap">
+            <span class="fruit-emoji">🍍</span>
+          </div>
+          <div class="fruit-card-body">
+            <h3>Sweet Pineapple</h3>
+            <p>Tropical paradise in every bite. Anti-inflammatory enzymes that support gut health.</p>
+            <div class="fruit-card-footer">
+              <span class="fruit-price">$5.99 <small>/ piece</small></span>
+              <button class="btn btn-sm" id="add-pineapple">Add to Cart</button>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== WHY US ===== -->
+  <section class="why-us section" id="why-us">
+    <div class="container">
+      <div class="section-tag">Benefits</div>
+      <h2 class="section-title">Why Choose <span class="highlight">Sunny Bytes?</span></h2>
+      <div class="why-grid">
+        <div class="why-card" id="why-organic">
+          <div class="why-icon">🌿</div>
+          <h3>100% Organic</h3>
+          <p>All our fruits are grown without synthetic pesticides or fertilizers. Pure nature, every time.</p>
+        </div>
+        <div class="why-card" id="why-delivery">
+          <div class="why-icon">⚡</div>
+          <h3>Lightning Delivery</h3>
+          <p>Order before noon, get it same day. Our cold-chain logistics ensure freshness guaranteed.</p>
+        </div>
+        <div class="why-card" id="why-variety">
+          <div class="why-icon">🌈</div>
+          <h3>Seasonal Variety</h3>
+          <p>Over 30 fruit varieties rotating with the seasons so you always get what's freshest.</p>
+        </div>
+        <div class="why-card" id="why-price">
+          <div class="why-icon">💰</div>
+          <h3>Fair Prices</h3>
+          <p>By cutting out the middleman, we offer farm-fresh quality at prices that make sense.</p>
+        </div>
+        <div class="why-card" id="why-planet">
+          <div class="why-icon">🌍</div>
+          <h3>Planet Friendly</h3>
+          <p>Zero-waste packaging, carbon-offset delivery, and a tree planted per 10 orders.</p>
+        </div>
+        <div class="why-card" id="why-subscribe">
+          <div class="why-icon">📦</div>
+          <h3>Fruit Box Plans</h3>
+          <p>Subscribe to weekly eco fruit boxes and save up to 25%. Customize your selection.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== TESTIMONIALS ===== -->
+  <section class="testimonials section" id="testimonials">
+    <div class="container">
+      <div class="section-tag">Reviews</div>
+      <h2 class="section-title">What Our <span class="highlight">Customers Say</span></h2>
+      <div class="testimonials-grid">
+        <div class="testimonial-card" id="review-1">
+          <div class="stars">⭐⭐⭐⭐⭐</div>
+          <p>"The mangoes were absolutely incredible — more flavor than anything I've tasted in years. Delivery was super fast and packaging was minimal and eco-friendly!"</p>
+          <div class="reviewer">
+            <div class="reviewer-avatar">SM</div>
+            <div>
+              <strong>Sarah M.</strong>
+              <span>Wellness Coach, LA</span>
+            </div>
+          </div>
+        </div>
+        <div class="testimonial-card featured" id="review-2">
+          <div class="stars">⭐⭐⭐⭐⭐</div>
+          <p>"I've been using the weekly fruit box plan for 3 months and my family has never eaten healthier. The kids actually ask for fruit now! Best thing I've subscribed to."</p>
+          <div class="reviewer">
+            <div class="reviewer-avatar">JK</div>
+            <div>
+              <strong>James K.</strong>
+              <span>Father of 3, New York</span>
+            </div>
+          </div>
+        </div>
+        <div class="testimonial-card" id="review-3">
+          <div class="stars">⭐⭐⭐⭐⭐</div>
+          <p>"As a chef, I'm very picky about produce. Sunny Bytes consistently delivers the highest quality citrus and berries. The Sicilian lemons are a game changer!"</p>
+          <div class="reviewer">
+            <div class="reviewer-avatar">LA</div>
+            <div>
+              <strong>Luna A.</strong>
+              <span>Executive Chef, Miami</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== ORDER / CTA ===== -->
+  <section class="order section" id="order">
+    <div class="container">
+      <div class="order-wrapper">
+        <div class="order-content">
+          <div class="section-tag">Start Today</div>
+          <h2 class="section-title" style="color:#fff;">Ready for Fresher,<br><span style="color:#ffd166;">Healthier Fruits?</span></h2>
+          <p style="color:rgba(255,255,255,0.8); font-size:1.1rem; margin-bottom:2rem;">
+            Join 500+ happy households getting eco fresh fruits every week. Your first box ships free!
+          </p>
+          <div class="order-form" id="order-form-wrap">
+            <form id="order-form" novalidate>
+              <div class="form-row">
+                <div class="form-group">
+                  <label for="fname">First Name</label>
+                  <input type="text" id="fname" placeholder="Anna" required />
+                </div>
+                <div class="form-group">
+                  <label for="lname">Last Name</label>
+                  <input type="text" id="lname" placeholder="Green" required />
+                </div>
+              </div>
+              <div class="form-group">
+                <label for="email">Email Address</label>
+                <input type="email" id="email" placeholder="anna@example.com" required />
+              </div>
+              <div class="form-group">
+                <label for="phone">Phone Number</label>
+                <input type="tel" id="phone" placeholder="+1 555 000 0000" />
+              </div>
+              <div class="form-group">
+                <label for="box-type">Choose Your Eco Box</label>
+                <select id="box-type">
+                  <option value="">Select a plan...</option>
+                  <option value="starter">🌱 Starter Box — 2kg (Free delivery)</option>
+                  <option value="family">🏡 Family Box — 5kg (Best value)</option>
+                  <option value="premium">✨ Premium Box — 8kg + exotic fruits</option>
+                  <option value="custom">🛒 Custom Selection</option>
+                </select>
+              </div>
+              <div class="form-group">
+                <label for="message">Special Requests (optional)</label>
+                <textarea id="message" rows="3" placeholder="Allergies, preferences, delivery notes..."></textarea>
+              </div>
+              <button type="submit" class="btn btn-primary btn-full" id="submit-order-btn">
+                <span>Get My Eco Fruit Box 🍊</span>
+              </button>
+              <p class="form-note">🔒 No spam. Cancel anytime. First box ships free.</p>
+            </form>
+            <div class="form-success" id="form-success" style="display:none;">
+              <div class="success-icon">🎉</div>
+              <h3>Order Received!</h3>
+              <p>Thank you! We'll contact you within 24 hours to confirm your first eco fruit box. Get ready for freshness!</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== FOOTER ===== -->
+  <footer class="footer" id="footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <a href="#" class="logo">
+            <span class="logo-icon">🌿</span>
+            <span class="logo-text">Sunny<span class="logo-accent">Bytes</span></span>
+          </a>
+          <p>Bringing the best of nature's harvest to your home. Eco grown, sustainably delivered.</p>
+          <div class="social-links">
+            <a href="#" class="social-btn" id="social-ig" aria-label="Instagram">📸</a>
+            <a href="#" class="social-btn" id="social-fb" aria-label="Facebook">👍</a>
+            <a href="#" class="social-btn" id="social-tw" aria-label="Twitter">🐦</a>
+          </div>
+        </div>
+        <div class="footer-links-col">
+          <h4>Shop</h4>
+          <ul>
+            <li><a href="#fruits">All Fruits</a></li>
+            <li><a href="#order">Fruit Boxes</a></li>
+            <li><a href="#order">Weekly Plans</a></li>
+            <li><a href="#order">Gift Baskets</a></li>
+          </ul>
+        </div>
+        <div class="footer-links-col">
+          <h4>Company</h4>
+          <ul>
+            <li><a href="#about">About Us</a></li>
+            <li><a href="#why-us">Our Promise</a></li>
+            <li><a href="#testimonials">Reviews</a></li>
+            <li><a href="#contact">Contact</a></li>
+          </ul>
+        </div>
+        <div class="footer-links-col" id="contact">
+          <h4>Contact</h4>
+          <ul>
+            <li>📧 hello@sunnybytes.eco</li>
+            <li>📞 +1 (555) 234-5678</li>
+            <li>📍 123 Orchard Lane, CA</li>
+            <li>🕐 Mon–Sat 7am–7pm</li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>© 2026 Sunny Bytes. All rights reserved. Made with 💚 for the planet.</p>
+        <p><a href="#">Privacy Policy</a> · <a href="#">Terms of Service</a></p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Cart notification -->
+  <div class="cart-toast" id="cart-toast">
+    <span class="cart-toast-icon">🛒</span>
+    <span id="cart-toast-msg">Added to cart!</span>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
